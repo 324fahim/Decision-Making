@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "total_tests": 13,
+    "passed_tests": 13,
+    "success_rate": 100.0
+  },
+  "results": [
+    {
+      "test": "Health Check",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:56.814697"
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.098335"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.133032"
+    },
+    {
+      "test": "Update User Values",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.176313"
+    },
+    {
+      "test": "Get User Values",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.209764"
+    },
+    {
+      "test": "Create Decision",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.261277"
+    },
+    {
+      "test": "Get User Decisions",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.297362"
+    },
+    {
+      "test": "Get Specific Decision",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:00:57.331769"
+    },
+    {
+      "test": "Analyze Decision",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:01:21.475537"
+    },
+    {
+      "test": "Get User Stats",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:01:21.531534"
+    },
+    {
+      "test": "Delete Decision",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:01:21.570607"
+    },
+    {
+      "test": "User Logout",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:01:21.604541"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-24T22:01:21.858907"
+    }
+  ],
+  "timestamp": "2026-01-24T22:01:21.859773"
+}

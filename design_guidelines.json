@@ -1,0 +1,132 @@
+{
+  "project_name": "Clarity Engine",
+  "design_philosophy": {
+    "core_concept": "Structured Thinking Tool",
+    "aesthetic": "Premium, Serious, Privacy-First, Dark Mode Only",
+    "archetype": "Jewel & Luxury (Deep Obsidian) + Swiss Precision",
+    "emotional_tone": "Clarity, Focus, Truth, Security"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body_large": "text-lg leading-relaxed",
+      "body_default": "text-base leading-relaxed text-slate-400",
+      "caption": "text-sm text-slate-500 uppercase tracking-widest"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;900&display=swap');"
+    ]
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "#020617",
+      "foreground": "#F8FAFC",
+      "card": "#0F172A",
+      "card_foreground": "#F8FAFC",
+      "popover": "#0F172A",
+      "popover_foreground": "#F8FAFC",
+      "primary": "#6366F1",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#1E293B",
+      "secondary_foreground": "#F8FAFC",
+      "muted": "#1E293B",
+      "muted_foreground": "#94A3B8",
+      "accent": "#1E293B",
+      "accent_foreground": "#F8FAFC",
+      "destructive": "#EF4444",
+      "destructive_foreground": "#FFFFFF",
+      "border": "#1E293B",
+      "input": "#1E293B",
+      "ring": "#6366F1"
+    },
+    "semantic": {
+      "bias_alert": "#F59E0B",
+      "clarity_score": "#10B981",
+      "fear_factor": "#EF4444",
+      "value_alignment": "#8B5CF6"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_gap": "py-24 md:py-32",
+      "element_gap": "gap-6 md:gap-8",
+      "internal_padding": "p-6 md:p-8"
+    },
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "features": "grid grid-cols-1 md:grid-cols-3 gap-8"
+    },
+    "border_radius": {
+      "default": "rounded-xl",
+      "card": "rounded-2xl",
+      "button": "rounded-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-[0_0_20px_rgba(99,102,241,0.3)] transition-all duration-300",
+      "secondary": "bg-secondary text-white hover:bg-secondary/80 border border-white/10",
+      "ghost": "hover:bg-white/5 text-slate-300 hover:text-white"
+    },
+    "cards": {
+      "default": "bg-card border border-white/5 shadow-xl backdrop-blur-sm",
+      "interactive": "group hover:border-primary/50 transition-colors duration-300 relative overflow-hidden"
+    },
+    "inputs": {
+      "default": "bg-slate-950/50 border-white/10 focus:border-primary/50 focus:ring-1 focus:ring-primary/50 transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-slate-950/70 border-b border-white/5",
+    "gradients": {
+      "hero_glow": "bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/20 via-slate-950/0 to-slate-950/0",
+      "card_shimmer": "bg-gradient-to-br from-white/5 to-transparent"
+    },
+    "motion": {
+      "hover_lift": "hover:-translate-y-1 transition-transform duration-300 ease-out",
+      "fade_in": "animate-in fade-in duration-700 slide-in-from-bottom-4"
+    }
+  },
+  "image_urls": {
+    "hero_abstract": {
+      "url": "https://images.unsplash.com/photo-1766430191948-80b41be6c881?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBjcnlzdGFsJTIwZ2VvbWV0cmljfGVufDB8fHx8MTc2OTI5MTQ1Nnww&ixlib=rb-4.1.0&q=85",
+      "alt": "Abstract blue geometric crystal structure representing clarity",
+      "category": "hero"
+    },
+    "structure_feature": {
+      "url": "https://images.unsplash.com/photo-1758846946209-52fd824f8a67?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwYXJjaGl0ZWN0dXJhbCUyMGNvbmNyZXRlJTIwZGFya3xlbnwwfHx8fDE3NjkyOTE0NjB8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist dark concrete architecture representing structure",
+      "category": "feature"
+    },
+    "vision_feature": {
+      "url": "https://images.unsplash.com/photo-1761857570544-83c168b5455b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxmb2dneSUyMG1vdW50YWluJTIwcGVhayUyMG1pbmltYWxpc3QlMjBibGFjayUyMGFuZCUyMHdoaXRlfGVufDB8fHx8MTc2OTI5MTQ1OHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Foggy mountain peak representing long-term vision",
+      "category": "feature"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. CLEANUP: Remove all default React CSS from App.css and index.css. Replace with the provided Tailwind config and base styles.",
+    "2. THEME: Enforce Dark Mode globally. Do not create a toggle. Hardcode 'dark' class in html or body.",
+    "3. FONTS: Add the Google Fonts import to index.css immediately.",
+    "4. COMPONENTS: Use Shadcn UI for all interactive elements (Forms, Dialogs, Dropdowns). Customize them to match the 'Jewel & Luxury' aesthetic (remove rounded-md, use rounded-xl or rounded-none where appropriate).",
+    "5. LAYOUT: Implement the 'Bento Grid' for the Dashboard. Use 'Tracing Beam' effects for the active decision card.",
+    "6. PRIVACY: Add a 'Privacy Shield' icon/badge in the footer and signup forms to reinforce the 'Privacy-First' promise.",
+    "7. NO SOCIALS: Do not add social login buttons other than Google (as requested). Do not add 'Share to Facebook' features.",
+    "8. DATA-TESTID: Ensure every button and input has a data-testid attribute."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop': No generic centered layouts. Use asymmetry.",
+    "Dark Mode Mastery: Never use pure black (#000000). Use Slate 950 (#020617).",
+    "Micro-Interactions: Every button must have a hover state (transform, glow, or color shift).",
+    "Accessibility: Ensure text contrast is at least 4.5:1. Use Slate 400 for secondary text, not Slate 600."
+  ]
+}

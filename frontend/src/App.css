@@ -1,0 +1,90 @@
+/* Custom styles for Clarity Engine */
+
+.App {
+    min-height: 100vh;
+}
+
+/* Privacy shield pulse animation */
+@keyframes privacy-pulse {
+    0%, 100% {
+        opacity: 0.7;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.privacy-pulse {
+    animation: privacy-pulse 2s ease-in-out infinite;
+}
+
+/* Confidence meter animation */
+@keyframes confidence-fill {
+    from {
+        width: 0%;
+    }
+}
+
+.confidence-fill {
+    animation: confidence-fill 1s ease-out forwards;
+}
+
+/* Tracing beam effect */
+.tracing-beam {
+    position: relative;
+}
+
+.tracing-beam::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, transparent, #6366f1, transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.tracing-beam:hover::before {
+    opacity: 1;
+}
+
+/* Analysis card glow */
+.analysis-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.analysis-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.1) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.analysis-card:hover::after {
+    opacity: 1;
+}
+
+/* Decision type badges */
+.badge-career {
+    @apply bg-blue-500/20 text-blue-400 border-blue-500/30;
+}
+
+.badge-business {
+    @apply bg-emerald-500/20 text-emerald-400 border-emerald-500/30;
+}
+
+.badge-relationship {
+    @apply bg-pink-500/20 text-pink-400 border-pink-500/30;
+}
+
+.badge-money {
+    @apply bg-amber-500/20 text-amber-400 border-amber-500/30;
+}
